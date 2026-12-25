@@ -1,1 +1,16 @@
-{"name":"3SCAPE NEXUS","short_name":"NEXUS","start_url":"./","display":"standalone","background_color":"#090b10","theme_color":"#090b10"}
+{
+  "name": "3SCAPE NEXUS",
+  "short_name": "NEXUS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "icons": [
+    {
+      "src": "./08DB7AE3-AB7F-4834-A374-94F36EA3ED7A.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
